@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.app-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-bottom: 1px solid #e4e7ed;
+  padding: 0 20px;
+  height: 60px !important;
+}
+
+.app-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #303133;
+  margin-right: 40px;
+  white-space: nowrap;
+}
+
+.nav-menu {
+  border-bottom: none !important;
+}
+
+.app-main {
+  flex: 1;
+  overflow: auto;
+  padding: 20px;
+  background: #f5f7fa;
+}
